@@ -1,6 +1,6 @@
 # Glory Joseph Mamani - Professional Portfolio
 
-Welcome to the repository for my personal and professional portfolio website, hosted on GitHub Pages. This site serves as a comprehensive digital resume highlighting my background in pharmacology, health education, and academic research.
+Welcome to the repository for my personal and professional portfolio website, hosted on GitHub Pages. This site serves as my comprehensive digital resume highlighting my background in pharmacology, health education, and academic research.
 
 ## Live Site
 You can view the live website here: [Glory Joseph Mamani](https://glorythe21st-web.github.io/glory-joseph-mamani_about-me)
